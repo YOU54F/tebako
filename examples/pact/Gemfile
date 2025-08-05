@@ -1,0 +1,52 @@
+# frozen_string_literal: true
+
+source "http://rubygems.org"
+
+# pact-ruby-standalone
+gem "pact"
+gem "pact_broker-client"
+gem "pact-mock_service"
+gem "pact-provider-verifier"
+
+# pact_broker
+# gem "nokogiri"
+# gem "mysql2"
+gem "pact_broker"
+gem "pg"
+# gem "sequel"
+gem "sqlite3"
+gem "thin"
+gem "padrino-core", ">= 0.16.0.pre3"
+gem "sinatra", "~> 4.0"
+gem "pact-support"
+gem "mutex_m"
+gem "csv"
+gem "pstore"
+
+# source "http://rubygems.org"
+
+# # pact-ruby-standalone
+# gem "pact", "~> 1.64"
+# gem "pact_broker-client", "~> 1.75", ">= 1.75.1"
+# gem "pact-mock_service", "~> 3.11", ">= 3.11.2" # cant upgrade until pact broker supports rack 3
+# gem "pact-provider-verifier", "~> 1.38"
+
+# # pact_broker
+
+# gem "nokogiri", "~> 1.16", ">= 1.16.2"
+# # gem 'pact_broker', '~> 2.111.0', '>= 2.111.0', path: '/Users/saf/dev/pact-foundation/pact_broker'
+# gem "mysql2", "~> 0.5.6"
+# gem "pact_broker", "~> 2.111.0", ">= 2.111.0"
+# gem "pg", "~> 1.5", ">= 1.5.5"
+# gem "puma", "~> 6.4", ">= 6.4.2"
+# gem "sequel", "~> 5.77"
+# gem "sqlite3", "~> 1.7", ">= 1.7.2", force_ruby_platform: true
+# # gem 'rackup', '~> 2.1'
+# gem "rack", ">= 2.2.3", "~> 2.2"
+# gem "thin"
+
+# pact-ffi
+# gem "httparty"
+# gem "pact-ffi"
+# gem "rake"
+# gem "rspec"

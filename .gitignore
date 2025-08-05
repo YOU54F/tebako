@@ -79,3 +79,85 @@ coverage/
 
 # Homebrew
 Brewfile.lock.json
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Vim
+*.swp
+
+# Compiled Dynamic libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# CMake files
+CMakeCache.txt
+CMakeSettings.json
+CMakeFiles
+cmake_install.cmake
+install_manifest.txt
+version.txt
+
+# Build files
+build
+out
+output
+pkg
+o
+
+# External dependencies
+deps
+
+# Generated files
+Gemfile.lock
+include/tebako-version.h
+src/tebako-fs.cpp
+
+# VS files
+.vs
+.vscode
+
+# Test artifacts
+tests/shunit2
+tests-2/Gemfile.lock
+*-package
+metanorma-package
+tests/test-11/tebako-test-0.0.1.gem
+tests/test-15/tebako-bundle-test-0.0.1.gem
+packed-mn
+.package-ready
+extract/
+source_filesystem/
+tebako_test.log
+.tebako/
+.t/
+tests-actions/
+.environment.version
+
+# rspec
+.rspec_status
+coverage/
+
+# tebafile
+.tebako.yml
+
+# Homebrew
+Brewfile.lock.json
+# Pact examples
+/test_bins
+/tmp
